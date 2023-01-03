@@ -20,7 +20,7 @@
   
 If the "required" here is true, all the stages need to be reached; if it is false, only one of the stages needs to be reached.  
   
-# 1.1.0
+# 1.0.0
 ## DataPack:  
   
 ```
