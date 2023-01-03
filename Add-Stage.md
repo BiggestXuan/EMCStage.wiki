@@ -12,7 +12,7 @@
 }
 ```
   
-## CraftTweaker  
+## CraftTweaker:  
   
 ```
 <recipetype:emc_stage:stage_limit>.add(IItemStack stack,String[] stages,boolean required)
